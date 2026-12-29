@@ -32,13 +32,13 @@ credit-card-fraud-analytics/
 
 * Engineered new analytical features:
 
-Transaction_ID (unique row identifier)
+* Transaction_ID (unique row identifier)
 
-Hour (transaction hour derived from Time, 0–23)
+* Hour (transaction hour derived from Time, 0–23)
 
-Day (Day 1 vs. Day 2 split at 86,400 seconds)
+* Day (Day 1 vs. Day 2 split at 86,400 seconds)
 
-Amount_Tier (Micro(<$10), Small($10-$100), Medium ($100-$500), High(>$500))
+* Amount_Tier (Micro(<$10), Small($10-$100), Medium ($100-$500), High(>$500))
 
 Risk_Zone (High Anomaly Zone (V14 <-5) vs. Normal Zone)
 
