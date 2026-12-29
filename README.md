@@ -40,7 +40,7 @@ credit-card-fraud-analytics/
 
 * Amount_Tier (Micro(<$10), Small($10-$100), Medium ($100-$500), High(>$500))
 
-Risk_Zone (High Anomaly Zone (V14 <-5) vs. Normal Zone)
+* Risk_Zone (High Anomaly Zone (V14 <-5) vs. Normal Zone)
 
 2. Exploratory Analysis (MySQL)
 
